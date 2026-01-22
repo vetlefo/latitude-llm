@@ -70,7 +70,7 @@
     "flydrive": "^1.1.0",
     "ioredis": "^5.4.1",
     "jose": "^5.8.0",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.17.23",
     "loops": "^3.3.0",
     "lucide-react": "^0.468.0",
     "monaco-editor": "^0.50.0",
